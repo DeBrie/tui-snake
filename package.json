@@ -1,0 +1,29 @@
+{
+  "name": "tui-snake",
+  "version": "1.0.0",
+  "description": "Snake game built with Ink TUI framework",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "snake",
+    "game",
+    "tui",
+    "ink",
+    "terminal"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "ink": "^4.4.1",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.3.0"
+  }
+}
